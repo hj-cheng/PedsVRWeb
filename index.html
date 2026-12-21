@@ -1,0 +1,524 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Structured Discourse Modelling for VR Resuscitation Team Feedback</title>
+
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+  <link rel="stylesheet" href="./static/css/bulma.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
+  <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="./static/css/index.css">
+  <link rel="icon" href="./static/images/favicon.svg">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="./static/js/fontawesome.all.min.js"></script>
+  <script src="./static/js/bulma-carousel.min.js"></script>
+  <script src="./static/js/bulma-slider.min.js"></script>
+  <script src="./static/js/index.js"></script>
+
+  <style>
+    .image-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      margin-top: 10px;
+    }
+
+    .image-container img {
+      max-width: 10%;
+      height: auto;
+      border: 2px solid #ffffff;
+      border-radius: 10px;
+    }
+
+    .grid-skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 2rem;
+    }
+
+    .grid-robustness {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 20px;
+      margin-top: 2rem;
+    }
+
+    .video-item {
+      text-align: center;
+    }
+
+    .video-item video {
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+    }
+
+    .caption {
+      margin-top: 10px;
+      font-size: 16px;
+      color: #222;
+    }
+
+    .hero-video-container {
+      display: flex;
+      justify-content: center;
+      padding-bottom: 2rem;
+    }
+
+    .hero-video {
+      width: 80%;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .author-block-container {
+      margin-top: 1.5rem;
+    }
+
+    .author-block {
+      margin: 0 10px;
+      white-space: nowrap;
+    }
+
+    .affiliation-block {
+      margin-top: 1rem;
+      font-size: 0.95rem;
+    }
+
+    .fig-caption {
+      margin-top: 0.75rem;
+      line-height: 1.5;
+      font-size: 0.9rem;
+      color: #7a7a7a;
+      text-align: justify;
+    }
+
+    .paper-fig {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .video-placeholder {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 10px;
+      background: #f5f5f5;
+      border: 1px dashed #b5b5b5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #7a7a7a;
+      font-size: 1.1rem;
+    }
+
+    .results-table th,
+    .results-table td {
+      text-align: center !important;
+      vertical-align: middle !important;
+    }
+
+    .results-table tr.ours td {
+      font-weight: 600;
+      background: #f3f0ff;
+    }
+
+    .contribution-block {
+      margin-top: 0.5rem;
+      font-style: italic;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXDZK5L5FH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag('js', new Date());
+
+  gtag('config', 'G-XXDZK5L5FH');
+</script>
+
+<body>
+
+  <section class="hero">
+    <div class="hero-body">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column has-text-centered">
+            <h1 class="title is-1 publication-title">
+              Structured Discourse Modelling for Automated Team Communication Feedback in Paediatric VR Resuscitation Training
+            </h1>
+
+            <!-- TODO: add affiliations (superscripts + affiliation-block) once confirmed. -->
+            <div class="author-block-container is-size-5">
+              <div class="publication-authors">
+                <span class="author-block">
+                  Aiden Tat Yang Koh
+                </span>
+                <span class="author-block">
+                  <a href="https://hj-cheng.github.io/">Haojie Cheng</a><sup>&dagger;</sup>
+                </span>
+                <span class="author-block">
+                  Shaun Jing Heng Ong
+                </span>
+              </div>
+              <div class="publication-authors">
+                <span class="author-block">
+                  Matthew Kuang Liang Chan
+                </span>
+                <span class="author-block">
+                  Chee Teck Koh
+                </span>
+                <span class="author-block">
+                  <a href="https://cde.nus.edu.sg/edic/staff/khoo-eng-tat/">Eng Tat Khoo</a>
+                </span>
+              </div>
+
+              <div class="contribution-block">
+                <span class="author-block"><sup>&dagger;</sup>Corresponding author</span>
+              </div>
+              <div class="affiliation-block">
+                <span class="author-block"><strong>IEEE VR 2027 (TVCG Journal Track)</strong></span>
+              </div>
+            </div>
+
+            <!-- TODO: fill in the href of each button once the links are public. -->
+            <div class="publication-links">
+              <!-- Paper -->
+              <span class="link-block">
+                <a href="" class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                    <i class="fas fa-file-pdf"></i>
+                  </span>
+                  <span>Paper</span>
+                </a>
+              </span>
+              <!-- arXiv -->
+              <span class="link-block">
+                <a href="" class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                    <i class="ai ai-arxiv"></i>
+                  </span>
+                  <span>arXiv</span>
+                </a>
+              </span>
+              <!-- Code -->
+              <span class="link-block">
+                <a href="" class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                    <i class="fab fa-github"></i>
+                  </span>
+                  <span>Code</span>
+                </a>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Teaser -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container is-max-desktop">
+      <img src="./static/images/Teaser.png" alt="System overview" class="paper-fig">
+      <p class="fig-caption">
+        End-to-end overview of the automated team communication feedback system applied to a multi-user paediatric
+        resuscitation VR simulation. Timestamped multi-user speech (left) is parsed into a structured discourse
+        representation with communicative act labels and thread links (centre), from which rubric-aligned feedback
+        on team-communication behaviours is generated (right).
+      </p>
+    </div>
+  </section>
+
+  <!-- Video Section -->
+  <section class="section">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">Video</h2>
+
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <div class="publication-video">
+            <!-- TODO: put the YouTube video ID in the iframe below, uncomment it, and delete the placeholder div. -->
+            <!--
+            <iframe
+              src="https://www.youtube.com/embed/VIDEO_ID"
+              frameborder="0"
+              allow="autoplay; encrypted-media; picture-in-picture"
+              allowfullscreen
+              style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);">
+            </iframe>
+            -->
+            <div class="video-placeholder">Video coming soon</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Abstract Section -->
+  <section class="section">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">Abstract</h2>
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <div class="content has-text-justified">
+            <p>
+            Immersive Virtual Reality (VR) has made multi-user emergency simulations widely accessible, offering a scalable platform for paediatric resuscitation training. However, expert-led debriefing of team communication remains difficult to scale. Current automated feedback pipelines using Large Language Models (LLMs) typically treat multi-party dialogue as a flat chronological sequence, disregarding parallel conversational threads and re-convergence patterns that underpin coordination in time-critical paediatric resuscitation scenarios, thereby limiting the reliability of automated communication assessment. We present a structured discourse pipeline that is, to our knowledge, the first to computationally model parallel dialogue threads for automated communication evaluation in VR emergency clinical team training. The system applies Automated Speech Recognition to produce speaker-attributed timestamped transcripts, then performs discourse-thread reconstruction by utilising an instruction-tuned LLM to annotate each utterance with a dialogue-act label and predict thread links via a candidate-set mechanism that combines temporal recency with open-loop tracking, producing an utterance graph that captures conversational divergence and re-convergence. This then serves as the input to rubric-aligned metric scoring and evidence-grounded feedback generation. We evaluate our approach in the context of paediatric resuscitation simulation across two studies. In Study 1, the pipeline achieves strong agreement with blinded expert annotations. The discourse-structured representation substantially improves downstream behaviour detection (&Delta;F1 = +0.243) and polarity assignment (&Delta;F1 up to +0.508) over a flat-transcript baseline, particularly for multi-party, multi-threaded exchanges. In Study 2, a preliminary between-groups experiment in a networked three-role VR resuscitation simulation suggests that system-generated feedback, reviewed by teams without an instructor present, can support improvement comparable to expert-led debriefing.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Method Section -->
+  <section class="section">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">Method</h2>
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-full-width">
+          <img src="./static/images/Pipeline.png" alt="System pipeline" class="paper-fig">
+          <p class="fig-caption">
+            System pipeline illustrated on an excerpt from a paediatric resuscitation VR simulation. (A) Raw ASR transcript with interleaved multi-party speech. (B) Discourse-thread reconstruction classifies each utterance with a communicative act label. (C) Utterance candidates are selected for thread linking. (D) Directed edges and the corresponding relation type, if any, are added between utterances. (E) Act label, thread and relation type are appended to the original utterance. (F) SME-aligned LLM scoring identifies discrete team-communication behaviour instances and links supporting evidence from the enriched transcript. Results are rendered as a participant-facing worksheet for debrief.
+          </p>
+        </div>
+      </div>
+
+      <div class="columns is-variable is-5" style="margin-top: 1.5rem;">
+        <div class="column">
+          <h4 class="title is-5">Timestamped Transcripts</h4>
+          <div class="content">
+            <p>
+              Each participant is recorded on a role-attributed audio channel. After cross-channel bleed is
+              attenuated, WhisperX produces word-level timestamps from which time-accurate utterance spans are
+              derived.
+            </p>
+          </div>
+        </div>
+        <div class="column">
+          <h4 class="title is-5">Discourse-Thread Reconstruction</h4>
+          <div class="content">
+            <p>
+              An instruction-tuned LLM assigns each utterance one of nine discourse act labels and links it to a
+              prior utterance. Candidates combine recent utterances with open antecedents (questions,
+              clarifications, or instructions still awaiting a response), yielding an utterance graph that captures
+              divergence and re-convergence.
+            </p>
+          </div>
+        </div>
+        <div class="column">
+          <h4 class="title is-5">SME-Aligned Scoring</h4>
+          <div class="content">
+            <p>
+              The enriched transcript is scored against seven expert-reviewed communication-behaviour categories.
+              Each detected instance is classified as positive or negative and linked to its supporting
+              utterances, giving feedback that is traceable to specific simulation moments.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="columns is-vcentered is-variable is-6" style="margin-top: 1.5rem;">
+        <div class="column is-half">
+          <img src="./static/images/Worksheet.png" alt="Feedback worksheet excerpt" class="paper-fig">
+          <p class="fig-caption">
+            Excerpt from the participant-facing worksheet aligning scored communication behaviours with supporting
+            utterances. Colour coding indicates positive (green) and negative (red) assessments. Some columns
+            omitted for brevity.
+          </p>
+        </div>
+        <div class="column is-half">
+          <div class="content">
+            <p><strong>Communication-behaviour categories</strong></p>
+            <ul>
+              <li>Roles &amp; Responsibilities</li>
+              <li>Closed Loop Communication</li>
+              <li>Clear Messages</li>
+              <li>Knowing One's Limitations</li>
+              <li>Constructive Intervention</li>
+              <li>Summarisation &amp; Re-evaluation</li>
+              <li>Knowledge Sharing</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VR Environment Section -->
+  <section class="section">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">Multi-User VR Resuscitation Environment</h2>
+
+      <div class="columns is-variable is-5">
+        <div class="column is-half">
+          <img src="./static/images/VRSetup.png" alt="Participants and their avatars" class="paper-fig">
+          <p class="fig-caption">
+            Team Leader, Airway and Compressor participants interact with a paediatric patient experiencing cardiac
+            arrest in the multi-user VR infant resuscitation simulation.
+          </p>
+        </div>
+        <div class="column is-half">
+          <img src="./static/images/Tools.png" alt="Medical tools and actions" class="paper-fig">
+          <p class="fig-caption">
+            Medical tools and actions available for use. From left to right: interactable tools and medication,
+            administration of masks (nebulizer), administration of medication (adrenaline), and Airway and
+            Compressor resuscitating the infant.
+          </p>
+        </div>
+      </div>
+
+      <div class="columns is-centered has-text-centered" style="margin-top: 1.5rem;">
+        <div class="column is-full-width">
+          <img src="./static/images/Scenario.png" alt="Scenario stages" class="paper-fig">
+          <p class="fig-caption">
+            The seven stages of the Study 2 VR scenario, captured from the instructor&rsquo;s networked spectator view. The infant presents in respiratory distress and deteriorates through respiratory arrest to cardiac arrest, requiring the team to escalate from supplemental oxygen to bag-valve-mask ventilation and then to full cardiopulmonary resuscitation with defibrillator pad placement and adrenaline administration.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Study 1 Section -->
+  <section class="section">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">Study 1: Expert Agreement and Discourse-Structure Ablation</h2>
+
+      <div class="content has-text-justified">
+        <p>
+          Seven recorded paediatric resuscitation simulation sessions with five-role teams (35 junior doctors) were
+          annotated by two blinded expert evaluators. The discourse-structured pipeline is compared with a flat
+          baseline that uses the same rubric, scoring model, and prompting procedure, differing only in whether
+          discourse-structure annotations are provided to the scorer.
+        </p>
+      </div>
+
+      <div class="table-container" style="margin-top: 1rem;">
+        <table class="table is-bordered is-narrow is-fullwidth results-table">
+          <thead>
+            <tr><th>Level</th><th>Variant</th><th>Precision</th><th>Recall</th><th>F1</th></tr>
+          </thead>
+          <tbody>
+            <tr class="ours"><td rowspan="2">Colour-Blind (region detection)</td><td>Discourse-structured</td><td>.856</td><td>.854</td><td>.855</td></tr>
+            <tr><td>Flat transcript</td><td>.657</td><td>.572</td><td>.612</td></tr>
+            <tr class="ours"><td rowspan="2">Red-Aware (negative)</td><td>Discourse-structured</td><td>.628</td><td>.891</td><td>.737</td></tr>
+            <tr><td>Flat transcript</td><td>.330</td><td>.512</td><td>.401</td></tr>
+            <tr class="ours"><td rowspan="2">Green-Aware (positive)</td><td>Discourse-structured</td><td>.825</td><td>.724</td><td>.771</td></tr>
+            <tr><td>Flat transcript</td><td>.575</td><td>.387</td><td>.463</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="fig-caption">
+        Grand micro-averaged agreement with expert annotations across all seven categories and recordings
+        (33,243 row-level decisions per variant).
+      </p>
+
+      <div class="content" style="margin-top: 1.5rem;">
+        <ul>
+          <li>The discourse-structured variant outperformed the flat baseline on all seven categories, with the
+            largest detection gains in Knowledge Sharing (&Delta;F1 = +0.429), Constructive Intervention (+0.342),
+            Clear Messages (+0.261), and Closed Loop Communication (+0.250).</li>
+          <li>For positive assessment of Clear Messages and Closed Loop Communication, the flat baseline's F1 fell
+            below 0.15, while the discourse-structured variant gained +0.508 and +0.497.</li>
+          <li>Matched system&ndash;expert spans achieve a mean IoU of 0.899 (median 1.000).</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Study 2 Section -->
+  <section class="section">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">Study 2: Automated vs. Human Feedback</h2>
+
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-full-width">
+          <img src="./static/images/Study2.png" alt="Study 2 setup" class="paper-fig">
+          <p class="fig-caption">
+            Experimental setup of Study 2. Participants complete the paediatric VR resuscitation scenario (left), followed by either automated feedback (middle) or human feedback (right).
+          </p>
+        </div>
+      </div>
+
+      <div class="content has-text-justified" style="margin-top: 1rem;">
+        <p>
+          24 participants formed eight three-role teams. Each team completed two matched VR scenarios (S1 and S2);
+          between them, four teams independently reviewed the system-generated worksheet and four teams received a
+          verbal debrief from an experienced instructor. Two blinded evaluators scored every transcript. The balance
+          rate, (G &minus; R) / (G + R), summarises positive (G) relative to negative (R) annotated behaviours.
+        </p>
+      </div>
+
+      <div class="table-container" style="margin-top: 1rem;">
+        <table class="table is-bordered is-narrow is-fullwidth results-table">
+          <thead>
+            <tr><th>Measure</th><th>Automated Feedback</th><th>Human Feedback</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Overall balance rate (Evaluator 1)</td><td>+0.223</td><td>+0.123</td></tr>
+            <tr><td>Overall balance rate (Evaluator 2)</td><td>+0.250</td><td>+0.093</td></tr>
+            <tr><td>Clear Messages</td><td>+0.453</td><td>+0.045</td></tr>
+            <tr><td>Closed Loop Communication</td><td>+0.429</td><td>+0.302</td></tr>
+            <tr><td>Constructive Intervention</td><td>0.000</td><td>0.000</td></tr>
+            <tr><td>Knowing One's Limitations</td><td>0.000</td><td>0.000</td></tr>
+            <tr><td>Knowledge Sharing</td><td>0.000</td><td>+0.083</td></tr>
+            <tr><td>Roles &amp; Responsibilities</td><td>+1.208</td><td>+0.500</td></tr>
+            <tr><td>Summarisation &amp; Re-evaluation</td><td>&minus;0.167</td><td>+0.321</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="fig-caption">
+        Mean change in balance rate from S1 to S2. Component-level rows are averaged across both evaluators;
+        positive values indicate improvement. With four teams per condition, these differences are descriptive
+        trends rather than inferential results.
+      </p>
+    </div>
+  </section>
+
+  <!-- Citation Section -->
+  <section class="section" id="BibTeX">
+    <div class="container is-max-desktop content">
+      <h2 class="title">Citation</h2>
+      <pre><code>@article{koh2027structured,
+  title={Structured Discourse Modelling for Automated Team Communication Feedback in Paediatric VR Resuscitation Training},
+  author={Koh, Aiden Tat Yang and Cheng, Haojie and Ong, Shaun Jing Heng and Chan, Matthew Kuang Liang and Koh, Chee Teck and Khoo, Eng Tat},
+  journal={IEEE Transactions on Visualization and Computer Graphics},
+  year={2027}}
+</code></pre>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="columns is-centered">
+        <div class="column is-8">
+          <div class="content">
+            <p>
+              This website is adapted from <a rel="license"
+                href="https://github.com/nerfies/nerfies.github.io">Nerfies</a>, licensed under a <a rel="license"
+                href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0
+                International License</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
